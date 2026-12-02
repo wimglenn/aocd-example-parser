@@ -2772,5 +2772,47 @@
       "answer_a":   "None",
       "answer_b":   "b_code[-9]"
     }
+  ],
+  "2026/02": [
+    {
+      "input_data": "a_code[12]",
+      "answer_a":   "a_code[-7]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_li[0].codes[0]",
+      "answer_a":   "a_li[0].codes[1]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_li[1].codes[0]",
+      "answer_a":   "a_li[1].codes[1]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_li[2].codes[0]",
+      "answer_a":   "a_li[2].codes[1]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "b_code[3]",
+      "answer_a":   "None",
+      "answer_b":   "b_code[-8]"
+    },
+    {
+      "input_data": "b_li[-3].codes[0]",
+      "answer_a":   "None",
+      "answer_b":   "b_li[-3].codes[-1]"
+    },
+    {
+      "input_data": "b_li[-2].codes[0]",
+      "answer_a":   "None",
+      "answer_b":   "b_li[-2].codes[-1]"
+    },
+    {
+      "input_data": "b_li[-1].codes[0]",
+      "answer_a":   "None",
+      "answer_b":   "b_li[-1].codes[-1]"
+    }
   ]
 }
