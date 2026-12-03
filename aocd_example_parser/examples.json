@@ -2814,5 +2814,86 @@
       "answer_a":   "None",
       "answer_b":   "b_li[-1].codes[-1]"
     }
+  ],
+  "2026/03": [
+    {
+      "answer_a":   "'1'",
+      "answer_b":   "'1'"
+    },
+    {
+      "input_data": "a_pre[1]",
+      "answer_a":   "'1'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[2]",
+      "answer_a":   "'1'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[3]",
+      "answer_a":   "'1'",
+      "answer_b":   "b_code[7]"
+    },
+    {
+      "input_data": "a_pre[4]",
+      "answer_a":   "'2'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[5]",
+      "answer_a":   "'2'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[6]",
+      "answer_a":   "'2'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[7]",
+      "answer_a":   "'2'",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[8]",
+      "answer_a":   "a_code[-4]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[9]",
+      "answer_a":   "a_code[-2]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "b_pre[1]",
+      "answer_a":   "None",
+      "answer_b":   "'1'"
+    },
+    {
+      "input_data": "b_pre[2]",
+      "answer_a":   "None",
+      "answer_b":   "'1'"
+    },
+    {
+      "input_data": "b_pre[3]",
+      "answer_a":   "None",
+      "answer_b":   "'1'"
+    },
+    {
+      "input_data": "b_pre[4]",
+      "answer_a":   "None",
+      "answer_b":   "b_code[-7]"
+    },
+    {
+      "input_data": "b_pre[5]",
+      "answer_a":   "None",
+      "answer_b":   "b_code[-7]"
+    },
+    {
+      "input_data": "b_pre[7]",
+      "answer_a":   "None",
+      "answer_b":   "b_code[-2]"
+    }
   ]
 }
