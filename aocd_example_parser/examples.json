@@ -763,7 +763,8 @@
     {
       "input_data": "a_code[10]",
       "answer_a":   "a_code[-3]",
-      "answer_b":   "None"
+      "answer_b":   "None",
+      "extra":      {"x": 7, "y": 4}
     }
   ],
   "2016/14": [
@@ -1291,7 +1292,8 @@
   "2018/06": [
     {
       "answer_a":   "a_em[-2]",
-      "answer_b":   "b_em[-3]"
+      "answer_b":   "b_em[-3]",
+      "extra":      {"max_sum": 32}
     }
   ],
   "2018/07": [
@@ -1962,6 +1964,11 @@
   "2020/08": [
     {
       "answer_b":   "b_code[-8]"
+    }
+  ],
+  "2020/09": [
+    {
+      "extra":      {"preamble": 5}
     }
   ],
   "2020/10": [
