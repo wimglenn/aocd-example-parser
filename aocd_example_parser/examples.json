@@ -2929,5 +2929,20 @@
     {
       "answer_b":   "b_code[-2]"
     }
+  ],
+  "2026/09": [
+    {
+      "answer_a":   "a_code[-6]",
+      "answer_b":   "b_code[-3]"
+    },
+    {
+      "input_data": "a_pre[5]",
+      "answer_a":   "a_code[-5]",
+      "answer_b":   "None"
+    },
+    {
+      "input_data": "a_pre[6]",
+      "answer_a":   "a_code[-2]"
+    }
   ]
 }
