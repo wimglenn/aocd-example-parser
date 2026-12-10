@@ -2944,5 +2944,10 @@
       "input_data": "a_pre[6]",
       "answer_a":   "a_code[-2]"
     }
+  ],
+  "2026/10": [
+    {
+      "answer_b":   "str(int(b_code[-2]) * int(b_code[-4]) * int(b_code[-7]))"
+    }
   ]
 }
