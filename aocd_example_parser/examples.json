@@ -2949,5 +2949,11 @@
     {
       "answer_b":   "str(int(b_code[-2]) * int(b_code[-4]) * int(b_code[-7]))"
     }
+  ],
+  "2026/11": [
+    {
+      "answer_a":   "a_code[-2]",
+      "answer_b":   "b_code[-4]"
+    }
   ]
 }
